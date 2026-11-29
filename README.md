@@ -37,5 +37,13 @@ Estas páginas **no son los sitios oficiales**. Van con `noindex` y un `robots.t
 - [Veterinaria Pacheco](veterinaria-pacheco/)
 - [Peluquería Pelos y Pelitos](pelos-y-pelitos/)
 - [El Farito Porteros Eléctricos](el-farito-porteros/)
+- [TecniFrost](tecnifrost/)
+- [Mini Fletes Capital BA](mini-fletes-capital/)
+- [Electricista matriculado Luis Ángel](electricista-luis-angel/)
+- [Herrería Cucha Cucha](herreria-cucha-cucha/)
+- [ALUCRISTALES PALERMO](alucristales-palermo/)
+- [PodologíaP&G](podologia-pg/)
+- [Tapicería Danes](tapiceria-danes/)
+- [Lavandería Tintorería](lavanderia-camargo/)
 
 Hecho por LCA ITECH.
