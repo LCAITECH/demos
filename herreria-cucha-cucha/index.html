@@ -19,7 +19,7 @@
         <span><span class="brand-small">Villa Crespo</span><span class="brand-name">Herrería Cucha Cucha</span></span>
       </a>
       <nav class="links" aria-label="Secciones">
-        <a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+        <a href="#dolores">¿Te pasa esto?</a><a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
@@ -38,13 +38,60 @@
         <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,7 en Google · 85 opiniones</p>
       </div>
       <div class="hero-photo">
-        <div class="theme-panel " aria-hidden="true"><svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="8" y="8" width="184" height="144" rx="16" fill="#1c1916"/>
-  <path d="M40 70h120c0 18-12 28-28 28H68c-16 0-28-10-28-28z" fill="#c9a227"/>
-  <rect x="52" y="44" width="96" height="16" rx="4" fill="#e8b86d"/>
-  <rect x="86" y="98" width="28" height="22" fill="#8a7a4a"/>
-  <rect x="70" y="120" width="60" height="10" rx="2" fill="#8a7a4a"/>
-  <path d="M150 40l8 22" stroke="#e85d04" stroke-width="5" stroke-linecap="round"/>
+        <div class="theme-panel live" aria-hidden="true"><svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="400" height="300" rx="24" fill="#1c1916"/>
+  <rect x="30" y="230" width="340" height="16" rx="3" fill="#3a2a16"/>
+  <g class="glow">
+    <ellipse cx="210" cy="168" rx="70" ry="18" fill="#e85d04" opacity=".35"/>
+  </g>
+  <path d="M80 150 h220 c0 28-20 42-46 42 H126 c-26 0-46-14-46-42z" fill="#c9a227"/>
+  <rect x="96" y="118" width="188" height="22" rx="4" fill="#e8b86d"/>
+  <rect x="176" y="192" width="48" height="38" fill="#8a7a4a"/>
+  <rect x="148" y="228" width="104" height="14" rx="3" fill="#8a7a4a"/>
+  <g transform="translate(210,70)">
+    <g class="hammer">
+      <rect x="-10" y="0" width="20" height="110" rx="4" fill="#5c3b16"/>
+      <rect x="-38" y="-18" width="76" height="32" rx="5" fill="#c9a227"/>
+      <rect x="-38" y="-18" width="76" height="8" fill="#e8b86d"/>
+    </g>
+  </g>
+  <g class="sparks">
+    <path class="s s1" d="M210 150 l24-28" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+    <path class="s s2" d="M210 150 l36-12" stroke="#ffe8a3" stroke-width="3" stroke-linecap="round"/>
+    <path class="s s3" d="M210 150 l18 10" stroke="#e85d04" stroke-width="3" stroke-linecap="round"/>
+    <path class="s s4" d="M210 150 l-20-30" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+    <path class="s s5" d="M210 150 l-34-8" stroke="#ffe8a3" stroke-width="3" stroke-linecap="round"/>
+    <path class="s s6" d="M210 150 l-14 12" stroke="#e85d04" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="s s7" d="M210 150 l8-36" stroke="#fff3c4" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="s s8" cx="236" cy="128" r="3" fill="#ffd166"/>
+    <circle class="s s9" cx="188" cy="122" r="2.5" fill="#ffe8a3"/>
+  </g>
+  <style>
+    .hammer{transform-origin:0px 8px;animation:hit 1.15s ease-in infinite}
+    @keyframes hit{
+      0%,20%{transform:rotate(-42deg)}
+      32%{transform:rotate(18deg)}
+      44%,100%{transform:rotate(-42deg)}
+    }
+    .glow{animation:flash 1.15s ease-in infinite;transform-origin:210px 168px}
+    @keyframes flash{0%,28%,50%,100%{opacity:.15;transform:scale(.8)}32%,38%{opacity:1;transform:scale(1.15)}}
+    .s{opacity:0}
+    .s1{animation:spark 1.15s ease-out infinite}
+    .s2{animation:spark 1.15s ease-out infinite .03s}
+    .s3{animation:spark 1.15s ease-out infinite .05s}
+    .s4{animation:spark 1.15s ease-out infinite .02s}
+    .s5{animation:spark 1.15s ease-out infinite .04s}
+    .s6{animation:spark 1.15s ease-out infinite .06s}
+    .s7{animation:spark 1.15s ease-out infinite .01s}
+    .s8{animation:spark 1.15s ease-out infinite .03s}
+    .s9{animation:spark 1.15s ease-out infinite .05s}
+    @keyframes spark{
+      0%,28%{opacity:0;transform:scale(.4)}
+      34%{opacity:1;transform:scale(1)}
+      60%{opacity:0;transform:scale(1.15)}
+      100%{opacity:0}
+    }
+  </style>
 </svg></div>
       </div>
     </div>
@@ -55,6 +102,18 @@
       <article class="card"><h3>Herrería en Villa Crespo</h3><p>Herrería Cucha Cucha trabaja en Cucha Cucha 1471, en el límite de Villa Crespo y Caballito, y publica su teléfono en Google: 11 6032-3194.</p></article>
       <article class="card"><h3>Taller de barrio</h3><p>No tienen una página propia. El contacto es directo, por teléfono, para pedir un trabajo o pasar por el taller.</p></article>
       <article class="card"><h3>Buenas opiniones</h3><p>En Google tienen 4,7 sobre 5, con 85 opiniones. El detalle de cada pieza o reparación conviene coordinarlo con ellos.</p></article>
+    </div>
+  </section>
+    <section id="dolores">
+    <div class="wrap">
+      <h2>¿Te pasa esto?</h2>
+      <p class="dolores-lead">Lo que suele complicarle la vida a quien necesita un trabajo en hierro. Y cómo te lo resuelve un taller de herrería.</p>
+      <div class="grid grid-2" style="margin-top:18px">
+        <article class="card dolor"><h3>Se me rompió la reja o el portón</h3><p>Una pieza de hierro doblada o trabada no se resuelve en la ferretería. En el taller la pueden reparar o hacer de nuevo.</p></article>
+        <article class="card dolor"><h3>Necesito algo a medida</h3><p>Un portón, una baranda o un marco que no es estándar se trabaja en el taller, según lo que hace falta.</p></article>
+        <article class="card dolor"><h3>No sé a quién llevarle el trabajo</h3><p>Un taller de barrio, con buenas opiniones, al que podés llamar y pasar.</p></article>
+        <article class="card dolor"><h3>Quiero que quede sólido, no un apaño</h3><p>La herrería es un oficio. Lo coordinás en Cucha Cucha 1471 y lo ven en el lugar.</p></article>
+      </div>
     </div>
   </section>
   <section id="servicios">

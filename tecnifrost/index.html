@@ -19,7 +19,7 @@
         <span><span class="brand-small">Belgrano</span><span class="brand-name">TecniFrost</span></span>
       </a>
       <nav class="links" aria-label="Secciones">
-        <a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+        <a href="#dolores">¿Te pasa esto?</a><a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
@@ -38,13 +38,57 @@
         <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,7 en Google · 125 opiniones</p>
       </div>
       <div class="hero-photo">
-        <div class="theme-panel " aria-hidden="true"><svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="8" y="8" width="184" height="144" rx="16" fill="#0b3a4f"/>
-  <path d="M100 28v104M100 80H48m52 0h52" stroke="#9fe0f7" stroke-width="6" stroke-linecap="round"/>
-  <path d="M64 44l36 36 36-36M64 116l36-36 36 36" stroke="#7ad0c9" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="100" cy="80" r="8" fill="#e8f7fb"/>
-  <rect x="36" y="30" width="18" height="28" rx="4" fill="#5ec8e8" opacity=".85"/>
-  <rect x="146" y="102" width="18" height="28" rx="4" fill="#5ec8e8" opacity=".7"/>
+        <div class="theme-panel live" aria-hidden="true"><svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="400" height="300" rx="24" fill="#0b3a4f"/>
+  <rect x="40" y="36" width="8" height="200" fill="#083848"/>
+  <rect x="40" y="36" width="320" height="8" fill="#083848"/>
+  <g class="unit">
+    <rect x="90" y="70" width="220" height="70" rx="16" fill="#e8f7fb"/>
+    <rect x="102" y="82" width="196" height="34" rx="8" fill="#0b3a4f"/>
+    <g class="flaps" stroke="#7ad0c9" stroke-width="3">
+      <path d="M112 96 h176"/>
+      <path d="M112 104 h176"/>
+      <path d="M112 112 h176"/>
+    </g>
+    <circle cx="118" cy="126" r="4" fill="#3db5d4" class="led"/>
+    <rect x="140" y="122" width="40" height="6" rx="2" fill="#1a6a8a"/>
+  </g>
+  <g class="air" stroke="#9fe0f7" stroke-width="3" fill="none" stroke-linecap="round">
+    <path class="w1" d="M120 148 c20 30 20 60 0 90"/>
+    <path class="w2" d="M160 148 c24 34 24 66 0 98"/>
+    <path class="w3" d="M200 148 c26 36 26 70 0 106"/>
+    <path class="w4" d="M240 148 c24 34 24 66 0 98"/>
+    <path class="w5" d="M280 148 c20 30 20 60 0 90"/>
+  </g>
+  <g class="flakes" fill="#e8f7fb">
+    <circle class="f1" cx="130" cy="170" r="3"/>
+    <circle class="f2" cx="170" cy="186" r="2.5"/>
+    <circle class="f3" cx="200" cy="166" r="3"/>
+    <circle class="f4" cx="236" cy="190" r="2.5"/>
+    <circle class="f5" cx="274" cy="174" r="3"/>
+    <circle class="f6" cx="188" cy="210" r="2"/>
+    <circle class="f7" cx="248" cy="220" r="2.5"/>
+  </g>
+  <style>
+    .flaps{animation:flap 2.2s ease-in-out infinite;transform-origin:200px 100px}
+    @keyframes flap{0%,100%{transform:rotate(0)}50%{transform:rotate(6deg)}}
+    .led{animation:blink 1.8s ease-in-out infinite}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+    .w1,.w2,.w3,.w4,.w5{stroke-dasharray:10 12;animation:flow 1.4s linear infinite}
+    .w2{animation-duration:1.6s}
+    .w3{animation-duration:1.3s}
+    .w4{animation-duration:1.7s}
+    .w5{animation-duration:1.5s}
+    @keyframes flow{to{stroke-dashoffset:-44}}
+    .f1{animation:fall 2.4s linear infinite}
+    .f2{animation:fall 2.8s linear infinite .3s}
+    .f3{animation:fall 2.2s linear infinite .6s}
+    .f4{animation:fall 2.6s linear infinite .2s}
+    .f5{animation:fall 2.3s linear infinite .8s}
+    .f6{animation:fall 2.7s linear infinite .4s}
+    .f7{animation:fall 2.5s linear infinite 1s}
+    @keyframes fall{0%{transform:translate(0,0);opacity:0}15%{opacity:1}100%{transform:translate(8px,90px);opacity:0}}
+  </style>
 </svg></div>
       </div>
     </div>
@@ -55,6 +99,18 @@
       <article class="card"><h3>Especialistas en aire</h3><p>En su página de Wix se presentan como una empresa de Belgrano dedicada a la venta, instalación, reparación, diseño y mantenimiento de sistemas de aire acondicionado.</p></article>
       <article class="card"><h3>Arreglos multimarca</h3><p>Trabajan sistemas split, split inverter, de ventana, centrales, MPS, MultiV e inyección y extracción, para el hogar y el comercio.</p></article>
       <article class="card"><h3>Buenas opiniones</h3><p>En Google tienen 4,7 sobre 5, con 125 opiniones. Quienes escriben destacan la atención por teléfono y WhatsApp, y el trabajo de limpieza e instalación.</p></article>
+    </div>
+  </section>
+    <section id="dolores">
+    <div class="wrap">
+      <h2>¿Te pasa esto?</h2>
+      <p class="dolores-lead">Lo que suele complicarle la vida a quien necesita un aire que funcione. Y cómo te lo resuelven en TecniFrost.</p>
+      <div class="grid grid-2" style="margin-top:18px">
+        <article class="card dolor"><h3>En casa no se puede estar</h3><p>En pleno calor el split no enfría, tira poco o ya ni prende. Un service o una reparación apunta a que el equipo vuelva a funcionar como corresponde.</p></article>
+        <article class="card dolor"><h3>No me animo a instalarlo yo</h3><p>Colgar un aire mal es un riesgo, para el equipo y para la pared. Un técnico lo instala y lo deja andando.</p></article>
+        <article class="card dolor"><h3>Tira olor, gotea o hace ruido</h3><p>Muchas veces es suciedad en los filtros o un desagüe tapado. Un mantenimiento deja el aparato de nuevo usable.</p></article>
+        <article class="card dolor"><h3>Se me rompió en el peor momento</h3><p>En verano no da esperar. Les escribís y coordinás una visita para que lo revisen.</p></article>
+      </div>
     </div>
   </section>
   <section id="servicios">

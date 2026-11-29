@@ -19,7 +19,7 @@
         <span><span class="brand-small">Villa Crespo</span><span class="brand-name">Tapicería Danes</span></span>
       </a>
       <nav class="links" aria-label="Secciones">
-        <a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+        <a href="#dolores">¿Te pasa esto?</a><a href="#servicios">Servicios</a><a href="#horarios">Horario</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
@@ -38,14 +38,50 @@
         <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 en Google · 435 opiniones</p>
       </div>
       <div class="hero-photo">
-        <div class="theme-panel " aria-hidden="true"><svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="8" y="8" width="184" height="144" rx="16" fill="#3a1a14"/>
-  <rect x="36" y="70" width="128" height="44" rx="12" fill="#c9845a"/>
-  <rect x="50" y="50" width="100" height="32" rx="10" fill="#e8b86d"/>
-  <rect x="28" y="78" width="22" height="36" rx="8" fill="#8b3a2a"/>
-  <rect x="150" y="78" width="22" height="36" rx="8" fill="#8b3a2a"/>
-  <rect x="52" y="114" width="14" height="16" rx="2" fill="#6b2a1e"/>
-  <rect x="134" y="114" width="14" height="16" rx="2" fill="#6b2a1e"/>
+        <div class="theme-panel live" aria-hidden="true"><svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="400" height="300" rx="24" fill="#3a1a14"/>
+  <!-- sofa -->
+  <g class="sofa">
+    <rect x="70" y="150" width="260" height="70" rx="18" fill="#6b2a1e"/>
+    <rect x="90" y="118" width="220" height="54" rx="16" fill="#8b3a2a"/>
+    <g class="cover">
+      <rect x="90" y="118" width="220" height="54" rx="16" fill="#e8b86d"/>
+    </g>
+    <rect x="58" y="158" width="36" height="58" rx="12" fill="#8b3a2a"/>
+    <rect x="306" y="158" width="36" height="58" rx="12" fill="#8b3a2a"/>
+    <rect x="96" y="216" width="22" height="22" rx="3" fill="#6b2a1e"/>
+    <rect x="282" y="216" width="22" height="22" rx="3" fill="#6b2a1e"/>
+  </g>
+  <!-- fabric roll -->
+  <g class="roll" transform="translate(64,86)">
+    <ellipse cx="0" cy="0" rx="22" ry="16" fill="#c9845a"/>
+    <ellipse cx="0" cy="0" rx="14" ry="10" fill="#f3d2b0"/>
+    <path class="sheet" d="M18 4 C 80 18, 140 8, 200 16" stroke="#e8b86d" stroke-width="16" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- needle + thread -->
+  <g class="needle" transform="translate(200,70)">
+    <rect x="-3" y="0" width="6" height="36" rx="1" fill="#f3d2b0"/>
+    <circle cy="0" r="7" fill="#c9845a"/>
+    <path d="M0 36 L0 70" stroke="#f6e6d8" stroke-width="2" stroke-dasharray="4 4" class="thread"/>
+  </g>
+  <path class="stitches" d="M110 146 H290" stroke="#6b2a1e" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <style>
+    .cover{transform-origin:90px 145px;animation:unveil 3.2s ease-in-out infinite;clip-path:inset(0 100% 0 0)}
+    @keyframes unveil{
+      0%,10%{clip-path:inset(0 100% 0 0)}
+      55%,100%{clip-path:inset(0 0 0 0)}
+    }
+    .sheet{stroke-dasharray:220;stroke-dashoffset:220;animation:unroll 3.2s ease-in-out infinite}
+    @keyframes unroll{0%,10%{stroke-dashoffset:220}55%,100%{stroke-dashoffset:0}}
+    .roll{animation:rollx 3.2s ease-in-out infinite}
+    @keyframes rollx{0%,10%{transform:translate(64px,86px) rotate(0)}55%,100%{transform:translate(250px,100px) rotate(240deg)}}
+    .needle{animation:sew .45s ease-in-out infinite}
+    @keyframes sew{0%,100%{transform:translate(200px,70px)}50%{transform:translate(200px,88px)}}
+    .stitches{stroke-dashoffset:120;animation:stitch 3.2s linear infinite}
+    @keyframes stitch{0%,15%{stroke-dashoffset:120}100%{stroke-dashoffset:0}}
+    .sofa{animation:settle 3.2s ease-in-out infinite}
+    @keyframes settle{0%,50%{transform:translateY(0)}62%{transform:translateY(2px)}74%,100%{transform:translateY(0)}}
+  </style>
 </svg></div>
       </div>
     </div>
@@ -56,6 +92,18 @@
       <article class="card"><h3>Tapicería en Villa Crespo</h3><p>Tapicería Danes trabaja en Juan Ramírez de Velasco 396. En Google publican el WhatsApp 11 5749-2698 junto a la dirección, y también el teléfono 11 4855-5463.</p></article>
       <article class="card"><h3>Néstor, «el Danés»</h3><p>En las opiniones lo nombran Néstor: retapiza sillas y sillones, elige telas con el cliente y entrega rápido. En su blog (muy antiguo) también mencionan fabricación sobre planos, cenefas, respaldos de cama, encolados, lustre y restauraciones.</p></article>
       <article class="card"><h3>5,0 en Google</h3><p>Tienen 5,0 sobre 5, con unas 435 opiniones. Es de las mejores notas de la zona, y el trabajo se coordina directo con ellos.</p></article>
+    </div>
+  </section>
+    <section id="dolores">
+    <div class="wrap">
+      <h2>¿Te pasa esto?</h2>
+      <p class="dolores-lead">Lo que suele complicarle la vida a quien tiene un sillón o unas sillas que todavía sirven, pero ya no se ven. Y cómo te lo resuelve una tapicería.</p>
+      <div class="grid grid-2" style="margin-top:18px">
+        <article class="card dolor"><h3>El sillón está bueno, pero la tela ya no</h3><p>Tirar un mueble que todavía sirve es una lástima. Lo retapizan y lo dejás en casa, renovado.</p></article>
+        <article class="card dolor"><h3>Tengo sillas manchadas o que ya no combinan</h3><p>Las retapizan, incluso piezas delicadas, y te orientan para elegir la tela.</p></article>
+        <article class="card dolor"><h3>Quiero un respaldo o un mueble a medida</h3><p>También fabrican sobre planos, no solo arreglan lo que ya tenés.</p></article>
+        <article class="card dolor"><h3>No quiero esperar una eternidad</h3><p>En las opiniones destacan que entregan rápido y son puntuales. Les escribís y coordinás el trabajo.</p></article>
+      </div>
     </div>
   </section>
   <section id="servicios">

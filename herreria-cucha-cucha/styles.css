@@ -102,3 +102,12 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:.85rem;border-top:1px so
 }
 @media(min-width:800px){.sticky-cta{display:none}}
 
+/* Live hero + dolores · LCA ITECH (animación SVG/CSS propia, sin stock de terceros) */
+.theme-panel.live{overflow:hidden}
+.theme-panel.live svg{width:96%;height:96%}
+.dolores-lead{max-width:60ch;color:var(--muted);margin:0 0 10px}
+.dolor{position:relative;border-left:4px solid var(--accent);padding-left:22px;transition:transform .25s ease,box-shadow .25s ease}
+.dolor:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion: reduce){
+  .theme-panel.live *,.theme-panel.live,.dolor{animation:none !important;transition:none !important}
+}
