@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Puerto de Muebles · Villa Devoto</title>
+  <meta name="description" content="Puerto de Muebles en Mercedes 2605, Villa Devoto. Mueblería con 4,5 en Google y 200 opiniones. Lunes a viernes de 9 a 19, sábados de 9 a 13.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-ribbon">Propuesta de rediseño · no es el sitio oficial · LCA ITECH</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-small">Villa Devoto</span>
+        <span class="brand-name">Puerto de Muebles</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+      <nav class="links" aria-label="Secciones">
+        <a href="#showroom">El local</a>
+        <a href="#horarios">Horario</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg" role="img" aria-label="Imagen ilustrativa de un living, no corresponde al local"></div>
+    <div class="wrap">
+      <p class="kicker">Mercedes 2605 · Villa Devoto</p>
+      <h1>Muebles para habitar, no solo para mirar.</h1>
+      <p class="lead">Un local de muebles en Devoto, fácil de encontrar y de visitar. Pasá a ver las piezas en persona y consultá lo que necesites.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541157716907">Llamar al 11 5771-6907</a>
+        <a class="btn ghost" href="#horarios">Ver horario</a>
+      </div>
+      <p class="rating">4,5 en Google · 200 opiniones</p>
+    </div>
+  </section>
+
+  <section id="showroom">
+    <div class="wrap">
+      <p class="kicker reveal">El local</p>
+      <h2 class="reveal">Un showroom para recorrer con calma.</h2>
+      <p class="note reveal">No publicamos un catálogo ni precios en esta demo: lo que hay en sala se ve en Mercedes 2605. Las fotos de abajo son ilustrativas del rubro (Unsplash) y no son del local.</p>
+      <div class="gallery" style="margin-top:32px">
+        <img class="reveal" src="assets/sillon.jpg" alt="Imagen ilustrativa de un sillón, no corresponde al local">
+        <div class="stack">
+          <img class="reveal" src="assets/comedor.jpg" alt="Imagen ilustrativa de un comedor, no corresponde al local">
+          <img class="reveal" src="assets/madera.jpg" alt="Imagen ilustrativa de madera y oficio, no corresponde al local">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="horarios" style="background:#ebe6df">
+    <div class="wrap grid grid-2">
+      <article class="card reveal">
+        <h2>Horario</h2>
+        <p>Según Google Maps:</p>
+        <ul class="hours">
+          <li><span>Lunes a viernes</span><span>9:00 a 19:00</span></li>
+          <li><span>Sábados</span><span>9:00 a 13:00</span></li>
+          <li><span>Domingos</span><span>Cerrado</span></li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h2>Cómo llegar</h2>
+        <p>Mercedes 2605, Villa Devoto, CABA.</p>
+        <p>Teléfono publicado en directorios: <a href="tel:+541157716907">11 5771-6907</a>. Conviene confirmarlo al llamar, porque no estaba en un sitio propio vigente.</p>
+        <iframe class="map" style="margin-top:16px;height:240px" title="Mapa de Puerto de Muebles en Villa Devoto" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Puerto+de+Muebles+Mercedes+2605+Villa+Devoto&output=embed"></iframe>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap">
+      <h2>Visitá el local o llamá.</h2>
+      <p>Esta demo no inventa un WhatsApp ni un mail: el canal que encontramos es el teléfono del local.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541157716907" style="background:#fff;color:#2a2522">Llamar al 11 5771-6907</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky-cta">
+    <a class="btn" href="tel:+541157716907" style="background:#fff;color:#2a2522">Llamar</a>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>Puerto de Muebles · Mercedes 2605, Villa Devoto · 11 5771-6907</p>
+      <p>Demo preparada por LCA ITECH. No es el sitio oficial. Fotos ilustrativas (Unsplash), no del local. El teléfono figura en directorios, no en una web propia vigente.</p>
+    </div>
+  </footer>
+  <script>
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced && 'IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(ents){
+        ents.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+    var btn = document.querySelector('.nav-toggle');
+    var links = document.querySelector('nav.links');
+    if(btn && links){
+      btn.addEventListener('click', function(){
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      links.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>La Pani · Panadería artesanal en Villa Crespo</title>
+  <meta name="description" content="La Pani, panadería artesanal en Luis Viale 350, Villa Crespo. Pan de masa madre y facturas a la vieja usanza. 4,6 en Google.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-ribbon">Propuesta de rediseño · no es el sitio oficial · LCA ITECH</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-small">Villa Crespo</span>
+        <span class="brand-name">La Pani</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+      <nav class="links" aria-label="Secciones">
+        <a href="#oficio">El oficio</a>
+        <a href="#horarios">Horario</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg" role="img" aria-label="Imagen ilustrativa de pan artesanal, no corresponde al local"></div>
+    <div class="wrap">
+      <p class="kicker">Luis Viale 350 · Villa Crespo</p>
+      <h1>El pan de siempre, hecho a la vieja usanza.</h1>
+      <p class="lead">En La Pani hornean pan y facturas de todo tipo y forma, panes de masa madre y panes saludables, para que cada día lleves a tu mesa algo recién hecho.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541151942166">Llamar al 11 5194-2166</a>
+        <a class="btn ghost" href="mailto:lapani.viale350@gmail.com">Escribir un mail</a>
+      </div>
+      <p class="rating">4,6 en Google · 291 opiniones</p>
+    </div>
+  </section>
+
+  <section id="oficio">
+    <div class="wrap mosaic">
+      <img class="tall reveal" src="assets/interior.jpg" alt="Imagen ilustrativa de un obrador, no corresponde al local">
+      <img class="reveal" src="assets/facturas.jpg" alt="Imagen ilustrativa de facturas, no corresponde al local">
+      <img class="reveal" src="assets/pan.jpg" alt="Imagen ilustrativa de pan, no corresponde al local">
+    </div>
+    <div class="wrap" style="margin-top:40px;max-width:720px">
+      <h2 class="reveal">Pan y facturas, como se hacían antes.</h2>
+      <p class="reveal">Así se presentan en su sitio: una panadería artesanal de Villa Crespo, con masa madre, panes saludables y el horno de todos los días. Los precios y el detalle de cada pieza conviene consultarlos en el local: acá no los inventamos.</p>
+      <p class="note reveal">Las fotos de esta demo son ilustrativas (Unsplash) y no son del local de Luis Viale 350.</p>
+    </div>
+  </section>
+
+  <section id="horarios" style="background:#efe4d2">
+    <div class="wrap grid grid-2">
+      <article class="card reveal">
+        <h2>Horario</h2>
+        <p>Según Google Maps:</p>
+        <ul class="hours">
+          <li><span>Lunes a viernes</span><span>7:30 a 19:30</span></li>
+          <li><span>Sábados</span><span>7:30 a 19:00</span></li>
+          <li><span>Domingos</span><span>Cerrado</span></li>
+        </ul>
+        <p class="note">En su web figuran horarios un poco distintos (lun a vie de 8 a 19:30 y sábados de 8 a 19). Si vas a ir sobre la hora, confirmá por teléfono o mail.</p>
+      </article>
+      <article class="card reveal">
+        <h2>Dos números, un mismo local</h2>
+        <p>En su web publican el <a href="tel:+541151942166">11 5194-2166</a>. En Google Maps aparece también el 11 7154-5223. El mail del local es <a href="mailto:lapani.viale350@gmail.com">lapani.viale350@gmail.com</a>.</p>
+        <p>Luis Viale 350, Villa Crespo, CABA.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="ubicacion">
+    <div class="wrap">
+      <h2>Estamos en Villa Crespo.</h2>
+      <p class="note">Luis Viale 350, a pasos del barrio de todos los días.</p>
+      <iframe class="map" style="margin-top:20px" title="Mapa de La Pani en Villa Crespo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=La+Pani+Panadería+Artesanal+Luis+Viale+350+Villa+Crespo&output=embed"></iframe>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap grid grid-2">
+      <div>
+        <h2>¿Un encargo o una consulta?</h2>
+        <p>Escribinos o llamá. En esta demo, el formulario abre tu correo con el mensaje listo.</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:+541151942166">Llamar</a>
+          <a class="btn ghost" href="mailto:lapani.viale350@gmail.com">Mail</a>
+        </div>
+      </div>
+      <form id="contacto-form">
+        <label>Nombre <input name="nombre" required autocomplete="name"></label>
+        <label>Teléfono <input name="telefono" type="tel" required autocomplete="tel"></label>
+        <label>Mensaje <textarea name="mensaje" rows="4" placeholder="Contanos qué necesitás. Los precios se confirman en el local."></textarea></label>
+        <button class="btn" type="submit">Enviar consulta</button>
+        <p class="form-note">Demo: el envío abre tu correo hacia lapani.viale350@gmail.com.</p>
+      </form>
+    </div>
+  </section>
+
+  <div class="sticky-cta">
+    <a class="btn" href="tel:+541151942166">Llamar</a>
+    <a class="btn dark" href="mailto:lapani.viale350@gmail.com">Mail</a>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>La Pani · Luis Viale 350, Villa Crespo · 11 5194-2166</p>
+      <p>Demo preparada por LCA ITECH. No es el sitio oficial. Fotos ilustrativas (Unsplash), no del local.</p>
+    </div>
+  </footer>
+  <script>
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced && 'IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(ents){
+        ents.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+    var btn = document.querySelector('.nav-toggle');
+    var links = document.querySelector('nav.links');
+    if(btn && links){
+      btn.addEventListener('click', function(){
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      links.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+      });
+    }
+    var form = document.getElementById('contacto-form');
+    if(form){
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var f = e.target;
+        var body = (f.mensaje.value||'') + '\n\n' + f.nombre.value + ' · ' + f.telefono.value;
+        location.href = 'mailto:lapani.viale350@gmail.com?subject=' + encodeURIComponent('Consulta para La Pani') + '&body=' + encodeURIComponent(body);
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

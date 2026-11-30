@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Parrilla Don Vicente · Florida, Vicente López</title>
+  <meta name="description" content="Parrilla Don Vicente en Hipólito Yrigoyen 2100, Florida, Vicente López. 4,2 en Google con 1611 opiniones. 11 4718-1409.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-ribbon">Propuesta de rediseño · no es el sitio oficial · LCA ITECH</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-small">Florida · Vicente López</span>
+        <span class="brand-name">Don Vicente</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+      <nav class="links" aria-label="Secciones">
+        <a href="#casa">La casa</a>
+        <a href="#horarios">Horario</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg" role="img" aria-label="Imagen ilustrativa de una parrilla, no corresponde al local"></div>
+    <div class="wrap">
+      <p class="kicker">Hipólito Yrigoyen 2100 · Florida</p>
+      <h1>Fuego, mesa y barrio.</h1>
+      <p class="lead">Una parrilla de Florida con más de mil seiscientas opiniones en Google. Reservá o consultá por teléfono: 11 4718-1409.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541147181409">Llamar al 11 4718-1409</a>
+        <a class="btn ghost" href="#horarios">Ver horario</a>
+      </div>
+      <p class="rating">4,2 en Google · 1611 opiniones</p>
+    </div>
+  </section>
+
+  <section id="casa">
+    <div class="wrap grid pics">
+      <img class="reveal" src="assets/parrilla.jpg" alt="Imagen ilustrativa de una parrilla, no corresponde al local">
+      <img class="reveal" src="assets/salon.jpg" alt="Imagen ilustrativa de un salón, no corresponde al local">
+    </div>
+    <div class="wrap" style="margin-top:36px;max-width:680px">
+      <h2 class="reveal">Una parrilla de zona norte, para ir a comer de verdad.</h2>
+      <p class="reveal">Don Vicente está en Florida, Vicente López, y abre al mediodía y a la noche entre semana. Esta demo no arma un menú ni pone precios: la carta se ve en el local o se consulta por teléfono.</p>
+      <p class="note reveal">Las fotos son ilustrativas (Unsplash) y no son del local de Yrigoyen 2100.</p>
+    </div>
+  </section>
+
+  <section id="horarios" style="background:#140f0c">
+    <div class="wrap grid grid-2">
+      <article class="board reveal">
+        <p class="kicker">Horario</p>
+        <h2>Cuándo estamos</h2>
+        <p class="note">Según Google Maps. Los lunes, cerrado.</p>
+        <ul class="hours">
+          <li><span>Lunes</span><span>Cerrado</span></li>
+          <li><span>Martes a sábado</span><span>11 a 15 y 20 a 23</span></li>
+          <li><span>Domingo</span><span>11:45 a 16</span></li>
+        </ul>
+      </article>
+      <article class="board reveal">
+        <p class="kicker">Dónde</p>
+        <h2>Florida, a la vuelta.</h2>
+        <p>Pdte. Hipólito Yrigoyen 2100, Florida, Vicente López.</p>
+        <p>Teléfono: <a href="tel:+541147181409">11 4718-1409</a></p>
+        <iframe class="map" style="margin-top:16px" title="Mapa de Parrilla Don Vicente en Florida" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Parrilla+Don+Vicente+Hipólito+Yrigoyen+2100+Florida+Vicente+López&output=embed"></iframe>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>Reservá o consultá.</h2>
+      <p>No encontramos un WhatsApp ni un mail propios. El canal que sí está publicado es el teléfono del local.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541147181409">Llamar al 11 4718-1409</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky-cta">
+    <a class="btn" href="tel:+541147181409">Llamar</a>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>Parrilla Don Vicente · Hipólito Yrigoyen 2100, Florida, Vicente López · 11 4718-1409</p>
+      <p>Demo preparada por LCA ITECH. No es el sitio oficial. Fotos ilustrativas (Unsplash), no del local.</p>
+    </div>
+  </footer>
+  <script>
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced && 'IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(ents){
+        ents.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+    var btn = document.querySelector('.nav-toggle');
+    var links = document.querySelector('nav.links');
+    if(btn && links){
+      btn.addEventListener('click', function(){
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      links.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

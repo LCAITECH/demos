@@ -1,0 +1,64 @@
+:root{--bg:#efe8df;--ink:#1f3d32;--rose:#c4a484;--paper:#f8f3ec;--muted:#6b655c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:var(--ink)}
+.wrap{width:min(1100px,calc(100% - 40px));margin-inline:auto}
+.demo-ribbon{background:var(--ink);color:#efe8df;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:30;background:rgba(239,232,223,.92);backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{text-decoration:none;color:var(--ink)}
+.brand-small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#7a6a58}
+.brand-name{display:block;font-family:"Libre Baskerville",Georgia,serif;font-size:1.25rem}
+nav.links{display:flex;gap:22px}
+nav.links a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.nav-toggle{display:none;background:none;border:0;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:#f8f3ec;text-decoration:none;border:0;border-radius:999px;padding:13px 22px;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.light{background:#fff;color:var(--ink)}
+.hero{position:relative;min-height:88vh;display:grid;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(100deg,rgba(239,232,223,.94) 0 46%,rgba(239,232,223,.35) 100%),url("assets/hero.jpg") right center/cover no-repeat;animation:ken 26s ease-in-out alternate infinite;transform:scale(1.04)}
+@keyframes ken{from{transform:scale(1.04)}to{transform:scale(1.08)}}
+.hero .wrap{position:relative;z-index:1;padding:10vh 0}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2.3rem,6vw,4.4rem);margin:.3em 0 .4em;max-width:16ch}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:600;color:#7a6a58}
+.lead{max-width:42ch;font-size:1.12rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.rating{margin-top:18px;color:#7a6a58}
+section{padding:88px 0}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 14px}
+.split{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.split{grid-template-columns:.9fr 1.1fr}}
+.split img{width:100%;height:500px;object-fit:cover}
+.quote{font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(1.3rem,3vw,1.85rem);line-height:1.45;font-style:italic;max-width:28ch}
+.grid{display:grid;gap:18px}
+@media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--paper);padding:26px 24px;border-top:2px solid var(--rose)}
+.hours{list-style:none;padding:0;margin:12px 0 0}
+.hours li{display:flex;justify-content:space-between;border-bottom:1px solid #e0d6c8;padding:8px 0}
+.note{color:var(--muted);font-size:.9rem}
+iframe.map{width:100%;height:300px;border:0}
+.contact{background:var(--ink);color:var(--paper)}
+.contact h2,.contact a{color:#f8f3ec}
+form{display:grid;gap:12px}
+label{font-size:.85rem;font-weight:600}
+input,textarea{width:100%;padding:12px 14px;border:0;border-radius:12px;font:inherit}
+.form-note{font-size:.8rem;color:#d9cfc2}
+.sticky-cta{position:sticky;bottom:0;display:none;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--ink);z-index:20}
+.sticky-cta .btn{flex:1}
+footer{padding:32px 0 64px;color:var(--muted);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .85s ease,transform .85s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero-bg{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:800px){
+  .nav-toggle{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;padding:16px 20px 24px}
+  nav.links.open{display:flex}
+  .sticky-cta{display:flex}
+  .hero{min-height:auto}
+  .hero .wrap{padding:64px 0 110px}
+  section,.contact{padding:64px 0}
+  .split img{height:260px}
+}

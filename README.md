@@ -45,5 +45,12 @@ Estas páginas **no son los sitios oficiales**. Van con `noindex` y un `robots.t
 - [PodologíaP&G](podologia-pg/)
 - [Tapicería Danes](tapiceria-danes/)
 - [Lavandería Tintorería](lavanderia-camargo/)
+- [Estudio Contable Brenner](estudio-contable-brenner/)
+- [La Pani](la-pani/)
+- [Puerto de Muebles](puerto-de-muebles/)
+- [Taller Sabatini mecánica](taller-sabatini/)
+- [Aldana Raab Estudio Jurídico](aldana-raab/)
+- [Parrilla Don Vicente](parrilla-don-vicente/)
+- [PIZZA Pirilo](pizza-pirilo/)
 
 Hecho por LCA ITECH.

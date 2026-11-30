@@ -1,0 +1,60 @@
+:root{--bg:#111114;--panel:#1a1a1e;--amber:#f5a623;--paper:#e8e4dc;--muted:#9a958b;--line:#2c2c32}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--paper);font-family:"Karla",system-ui,sans-serif;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--amber)}
+.wrap{width:min(1140px,calc(100% - 36px));margin-inline:auto}
+.demo-ribbon{background:var(--amber);color:#111;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:8px 16px;font-weight:700}
+header{position:sticky;top:0;z-index:30;background:rgba(17,17,20,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--paper)}
+.brand-mark{width:44px;height:44px;background:var(--amber);color:#111;display:grid;place-items:center;font-family:"Oswald",sans-serif;font-weight:600}
+.brand-small{display:block;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.brand-name{display:block;font-family:"Oswald",sans-serif;font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase}
+nav.links{display:flex;gap:20px}
+nav.links a{color:var(--paper);text-decoration:none;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
+.nav-toggle{display:none;background:none;border:0;color:#fff;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--amber);color:#111;text-decoration:none;border:0;padding:13px 20px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #fff}
+.hero{position:relative;min-height:90vh;display:grid;align-items:end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,20,.88) 0 42%,rgba(17,17,20,.35)),url("assets/hero.jpg") center/cover no-repeat;animation:ken 22s ease-in-out alternate infinite;transform:scale(1.05)}
+@keyframes ken{from{transform:scale(1.05)}to{transform:scale(1.12)}}
+.hero .wrap{position:relative;z-index:1;padding:0 0 10vh}
+h1,h2,h3{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.04em;text-transform:uppercase;line-height:1.05}
+h1{font-size:clamp(2.6rem,8vw,5.4rem);margin:.2em 0 .3em;max-width:14ch}
+.kicker{color:var(--amber);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+.lead{max-width:40ch;color:#d8d4cc;font-size:1.12rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.rating{margin-top:16px;color:var(--amber)}
+section{padding:84px 0}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 12px}
+.grid{display:grid;gap:16px}
+@media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--panel);border-left:4px solid var(--amber);padding:24px}
+.split{display:grid;gap:24px;align-items:center}
+@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
+.split img{width:100%;height:420px;object-fit:cover;filter:contrast(1.05)}
+.hours{list-style:none;padding:0;margin:12px 0 0}
+.hours li{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
+iframe.map{width:100%;height:300px;border:0;filter:grayscale(1) contrast(1.1)}
+.note{color:var(--muted);font-size:.9rem}
+form{display:grid;gap:12px}
+label{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+input,textarea{width:100%;padding:12px;border:1px solid var(--line);background:#0c0c0e;color:#fff;font:inherit}
+.form-note{font-size:.8rem;color:var(--muted)}
+.sticky-cta{position:sticky;bottom:0;display:none;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#111;z-index:20}
+.sticky-cta .btn{flex:1}
+footer{padding:32px 0 64px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero-bg{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:800px){
+  .nav-toggle{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:#111;flex-direction:column;padding:16px 20px 24px}
+  nav.links.open{display:flex}
+  .sticky-cta{display:flex}
+  .hero{min-height:84vh}
+  section{padding:64px 0}
+  .split img{height:240px}
+}

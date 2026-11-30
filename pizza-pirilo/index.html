@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>PIZZA Pirilo · San Telmo</title>
+  <meta name="description" content="PIZZA Pirilo en Defensa 821, San Telmo. Pizzería tradicional con 4,5 en Google y más de 2200 opiniones. 11 4307-0248.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-ribbon">Propuesta de rediseño · no es el sitio oficial · LCA ITECH</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-small">San Telmo</span>
+        <span class="brand-name">Pirilo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Abrir menú">Menú</button>
+      <nav class="links" aria-label="Secciones">
+        <a href="#casa">El local</a>
+        <a href="#horarios">Horario</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg" role="img" aria-label="Imagen ilustrativa de pizza, no corresponde al local"></div>
+    <div class="wrap">
+      <p class="kicker">Defensa 821 · San Telmo</p>
+      <h1>Pizza de barrio, en el corazón de San Telmo.</h1>
+      <p class="lead">Una pizzería que el barrio ya conoce, con más de dos mil opiniones en Google. Si querés ir, mirá el horario y llamá al 11 4307-0248.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541143070248">Llamar al 11 4307-0248</a>
+        <a class="btn ghost" href="#horarios">Ver horario</a>
+      </div>
+      <p class="rating">4,5 en Google · 2228 opiniones</p>
+    </div>
+  </section>
+
+  <section id="casa">
+    <div class="wrap mosaic">
+      <img class="reveal" src="assets/pizza.jpg" alt="Imagen ilustrativa de pizza, no corresponde al local">
+      <div class="col">
+        <img class="reveal" src="assets/horno.jpg" alt="Imagen ilustrativa de un horno, no corresponde al local">
+        <img class="reveal" src="assets/salon.jpg" alt="Imagen ilustrativa de un salón, no corresponde al local">
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:36px;max-width:700px">
+      <h2 class="reveal">Un clásico de Defensa, sin vueltas.</h2>
+      <p class="reveal">Pirilo está en Defensa 821 y aparece en el sitio de turismo de la Ciudad. Esta demo no inventa una carta ni pone precios: lo que hay para comer se ve en el local o se consulta por teléfono.</p>
+      <p class="note reveal">Las fotos son ilustrativas (Unsplash) y no son del local de Defensa 821. La presencia oficial del negocio, hoy, es su página de Facebook.</p>
+    </div>
+  </section>
+
+  <section class="tiles" id="horarios">
+    <div class="wrap grid grid-2">
+      <article class="card reveal">
+        <h2>Horario</h2>
+        <p>Según Google Maps. Los lunes, cerrado.</p>
+        <ul class="hours">
+          <li><span>Lunes</span><span>Cerrado</span></li>
+          <li><span>Martes a viernes</span><span>13 a 15:30 y 18 a 23</span></li>
+          <li><span>Sábados y domingos</span><span>18 a 00</span></li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h2>Dónde</h2>
+        <p>Defensa 821, San Telmo, CABA.</p>
+        <p>Teléfono: <a href="tel:+541143070248">11 4307-0248</a></p>
+        <iframe class="map" style="margin-top:14px" title="Mapa de PIZZA Pirilo en San Telmo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=PIZZA+Pirilo+Defensa+821+San+Telmo+Buenos+Aires&output=embed"></iframe>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <h2>¿Vas a pasar?</h2>
+      <p>No encontramos un mail ni un WhatsApp propios. El canal publicado es el teléfono del local.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+541143070248">Llamar al 11 4307-0248</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky-cta">
+    <a class="btn" href="tel:+541143070248">Llamar</a>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>PIZZA Pirilo · Defensa 821, San Telmo · 11 4307-0248</p>
+      <p>Demo preparada por LCA ITECH. No es el sitio oficial. Fotos ilustrativas (Unsplash), no del local.</p>
+    </div>
+  </footer>
+  <script>
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced && 'IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(ents){
+        ents.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+      document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    } else { document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+    var btn = document.querySelector('.nav-toggle');
+    var links = document.querySelector('nav.links');
+    if(btn && links){
+      btn.addEventListener('click', function(){
+        var open = links.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      links.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

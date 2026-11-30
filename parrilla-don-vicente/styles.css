@@ -1,0 +1,53 @@
+:root{--bg:#1a1410;--fire:#c4451c;--ember:#e07a3d;--bone:#ede6d9;--muted:#b8ab9a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--bone);font-family:"Literata",Georgia,serif;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--ember)}
+.wrap{width:min(1140px,calc(100% - 36px));margin-inline:auto}
+.demo-ribbon{background:var(--fire);color:#fff;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:8px 16px;font-family:"Bebas Neue",sans-serif;font-size:1rem}
+header{position:sticky;top:0;z-index:30;background:rgba(26,20,16,.92);backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{text-decoration:none;color:var(--bone);text-align:center}
+.brand-small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);font-family:"Literata",serif}
+.brand-name{display:block;font-family:"Bebas Neue",sans-serif;font-size:2rem;letter-spacing:.06em;line-height:1}
+nav.links{display:flex;gap:20px;font-family:"Bebas Neue",sans-serif;letter-spacing:.08em;font-size:1.15rem}
+nav.links a{color:var(--bone);text-decoration:none}
+.nav-toggle{display:none;background:none;border:0;color:#fff;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--fire);color:#fff;text-decoration:none;border:0;padding:14px 22px;font-family:"Bebas Neue",sans-serif;letter-spacing:.1em;font-size:1.15rem;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid var(--bone);color:var(--bone)}
+.hero{position:relative;min-height:94vh;display:grid;align-items:end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,20,16,.88) 0 30%,rgba(26,20,16,.25)),url("assets/hero.jpg") center/cover no-repeat;animation:ken 24s ease-in-out alternate infinite;transform:scale(1.05)}
+@keyframes ken{from{transform:scale(1.05)}to{transform:scale(1.12)}}
+.hero .wrap{position:relative;z-index:1;padding:0 0 11vh}
+h1,h2,h3{font-family:"Bebas Neue",sans-serif;font-weight:400;letter-spacing:.04em;line-height:0.95}
+h1{font-size:clamp(3.4rem,10vw,7.4rem);margin:.1em 0 .15em;max-width:14ch}
+.kicker{color:var(--ember);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700;font-family:"Literata",serif}
+.lead{max-width:38ch;font-size:1.15rem;color:#efe6d8}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.rating{margin-top:16px;color:var(--ember)}
+section{padding:90px 0}
+h2{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 12px}
+.grid{display:grid;gap:14px}
+@media(min-width:800px){.grid-2{grid-template-columns:1fr 1fr}.pics{grid-template-columns:1.1fr .9fr}}
+.pics img{width:100%;height:420px;object-fit:cover}
+.board{background:#241c16;border:1px solid #3a2e24;padding:28px}
+.hours{list-style:none;padding:0;margin:14px 0 0;font-size:1.05rem}
+.hours li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #3a2e24;padding:10px 0;font-family:"Bebas Neue",sans-serif;letter-spacing:.06em;font-size:1.25rem}
+.note{color:var(--muted);font-size:.9rem}
+iframe.map{width:100%;height:320px;border:0;filter:grayscale(.4) contrast(1.05)}
+.sticky-cta{position:sticky;bottom:0;display:none;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#1a1410;z-index:20}
+.sticky-cta .btn{flex:1}
+footer{padding:32px 0 64px;color:var(--muted);font-size:.85rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero-bg{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:800px){
+  .nav-toggle{display:block}
+  nav.links{display:none;position:absolute;left:0;right:0;top:100%;background:#1a1410;flex-direction:column;padding:16px 20px 24px}
+  nav.links.open{display:flex}
+  .sticky-cta{display:flex}
+  .hero{min-height:88vh}
+  section{padding:64px 0}
+  .pics img{height:240px}
+}
